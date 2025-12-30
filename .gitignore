@@ -1,0 +1,10 @@
+# Build artifacts
+build/
+plugins/
+*.o
+
+# macOS
+.DS_Store
+
+# Test files
+test_simple.dsp

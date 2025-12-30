@@ -167,7 +167,7 @@ with {
 declare name "HCl";
 declare version "1.0";
 declare description "303-style resonant LP filter";
-declare guid "HCl!";
+declare guid "ThHc";
 
 // Input names (0-indexed: input0, input1, etc.)
 declare input0 "L Audio";
